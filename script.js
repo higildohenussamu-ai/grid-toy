@@ -23,7 +23,7 @@ const grid = document.getElementById('grid');
     cell.className = 'cell';
 
 if (Math.random() < INVERT_PROBABILITY) {
-   cell.classes.add("black");
+   cell.classeList.add("black");
 }
      
     // Handle both click and drag events
